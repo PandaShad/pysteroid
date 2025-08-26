@@ -18,7 +18,7 @@ class CircleShape(pygame.sprite.Sprite):
     pass
   
   def collide(self, other_circle):
-    return self.position.distance_squared_to(other_circle.position) <= self.radius + other_circle.radius
+    return self.position.distance_to(other_circle.position) <= self.radius + other_circle.radius
 
   
   
